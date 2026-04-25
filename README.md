@@ -52,4 +52,3 @@ An intelligent, full-stack mock interview platform that simulates real interview
 
 ---
 
-## 📂 Project Structure  
